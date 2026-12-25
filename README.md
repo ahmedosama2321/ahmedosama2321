@@ -2,18 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,100:00d9ff&height=120&section=header&animation=fadeIn" width="100%"/>
 
-<pre>
- ▄▄▄       ██░ ██  ███▄ ▄███▓▓█████ ▓█████▄ 
-▒████▄    ▓██░ ██▒▓██▒▀█▀ ██▒▓█   ▀ ▒██▀ ██▌
-▒██  ▀█▄  ▒██▀▀██░▓██    ▓██░▒███   ░██   █▌
-░██▄▄▄▄██ ░▓█ ░██ ▒██    ▒██ ▒▓█  ▄ ░▓█▄   ▌
- ▓█   ▓██▒░▓█▒░██▓▒██▒   ░██▒░▒████▒░▒████▓ 
- ▒▒   ▓▒█░ ▒ ░░▒░▒░ ▒░   ░  ░░░ ▒░ ░ ▒▒▓  ▒ 
-  ▒   ▒▒ ░ ▒ ░▒░ ░░  ░      ░ ░ ░  ░ ░ ▒  ▒ 
-  ░   ▒    ░  ░░ ░░      ░      ░    ░ ░  ░ 
-      ░  ░ ░  ░  ░       ░      ░  ░   ░    
-                                      ░      
-</pre>
+<img src="./assets/name.svg" width="100%" alt="AHMED"/>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=900&color=00D9FF&center=true&vCenter=true&width=650&lines=root%40ahmed%3A~%23+whoami;cs+student+%2F%2F+full-stack+%2B+apps+%2B+security;building+apis+%2F%2F+building+rovs;%5Bok%5D+identity+resolved" /></a>
 
