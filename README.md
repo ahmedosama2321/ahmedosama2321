@@ -26,23 +26,9 @@
 
 <br>
 
-```
-┌─[ boot sequence ]───────────────────────────────────────────────┐
-│                                                                    │
-│  [ 0.001s ] loading kernel modules ......................... ok  │
-│  [ 0.041s ] mounting /home/ahmed ............................ ok │
-│  [ 0.118s ] init subsystem: cs @ pharos university .......... ok │
-│  [ 0.226s ] init subsystem: node.js ......................... ok │
-│  [ 0.309s ] init subsystem: react + next.js ................. ok │
-│  [ 0.371s ] init subsystem: app development .................. ok │
-│  [ 0.384s ] init subsystem: security ......................... ok │
-│  [ 0.397s ] init subsystem: rov-robotics ...................... ok │
-│  [ 0.455s ] loading crew: crocomarine + ieee pua .............. ok │
-│  [ 0.512s ] flag: caffeine_required ........................ true │
-│                                                                    │
-│  system ready. type 'about' to continue_                          │
-└────────────────────────────────────────────────────────────────┘
-```
+<div align="center">
+<img src="./assets/boot.svg" width="100%" alt="boot sequence: CS at Pharos, Node.js, React, Next.js, apps, security, ROV"/>
+</div>
 
 <br>
 
