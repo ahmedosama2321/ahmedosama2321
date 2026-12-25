@@ -20,7 +20,7 @@
 <img src="https://img.shields.io/badge/root-ahmed__osama-00d9ff?style=flat-square&labelColor=0a0a0a">
 <img src="https://img.shields.io/badge/location-alexandria%2C%20eg-8be9fd?style=flat-square&labelColor=0a0a0a">
 <img src="https://img.shields.io/badge/status-building-ffb86c?style=flat-square&labelColor=0a0a0a">
-<img src="https://img.shields.io/badge/team-crocomarine%20ROV-ff79c6?style=flat-square&labelColor=0a0a0a">
+<img src="https://img.shields.io/badge/uni-pharos%20university-ff79c6?style=flat-square&labelColor=0a0a0a">
 
 </div>
 
@@ -42,15 +42,9 @@
 
 ## `~$ cat about.md`
 
-CS student who likes building things for the web. I write APIs,
-design databases, and put interfaces on top of them — from a study
-task manager to a real-time multiplayer game. I care about the gap between
-code that works on my machine and code that works in production.
-
-```diff
-- an app that works on localhost
-+ an app that survives real users, bad input, and latency
-```
+<div align="center">
+<img src="./assets/about.svg" width="100%" alt="CS student who likes building things for the web: APIs, databases and interfaces."/>
+</div>
 
 <br>
 
