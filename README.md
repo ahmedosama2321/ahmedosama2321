@@ -112,11 +112,13 @@
 <br>
 
 <div align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ahmedosama2321&bg_color=0a0a0a&color=c9d1d9&line=00d9ff&point=ff79c6&area=true&hide_border=true" width="100%" alt="contribution activity graph"/>
+</div>
 
-<img src="https://img.shields.io/badge/arabic-native-00d9ff?style=flat-square&labelColor=0a0a0a">
-<img src="https://img.shields.io/badge/english-C1-00d9ff?style=flat-square&labelColor=0a0a0a">
-<img src="https://img.shields.io/badge/german-B1-00d9ff?style=flat-square&labelColor=0a0a0a">
+<br>
 
+<div align="center">
+<img src="./assets/languages.svg" width="100%" alt="Arabic native, English C1, German B1"/>
 </div>
 
 <br>
