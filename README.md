@@ -49,6 +49,12 @@
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
+<div align="center">
+<img src="./assets/terminal.svg" width="100%" alt="animated terminal"/>
+</div>
+
+<br>
+
 ## `~$ cat about.md`
 
 CS student who likes building things for the web. I write APIs,
