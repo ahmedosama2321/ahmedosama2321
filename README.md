@@ -72,16 +72,9 @@ code that works on my machine and code that works in production.
 
 ## `~$ neofetch`
 
-```
-        _/\_              root@ahmed
-       ( ◕.◕ )             ----------
-        > ^ <               os      : windows / linux
-                             editor  : vscode
-     /\_/\   /\_/\           field   : cs — full stack, apps, & security
-    ( ^.^ ) ( o.o )          path    : js -> node -> react -> next -> deployment
-     > ^ <   > ^ <           uni     : pharos university, alexandria
-                             langs   : arabic (native) · en (C1) · de (B1)
-```
+<div align="center">
+<img src="./assets/neofetch.svg" width="100%" alt="neofetch: CS student at Pharos University — full stack, apps and security"/>
+</div>
 
 <br>
 
