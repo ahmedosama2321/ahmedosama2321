@@ -68,32 +68,9 @@ code that works on my machine and code that works in production.
 
 ## `~$ ls -la ./focus`
 
-<table>
-<tr><td width="50%" valign="top">
-
-**online**
-```diff
-+ javascript
-+ node.js / express
-+ react
-+ next.js
-+ databases (sql)
-```
-
-</td><td width="50%" valign="top">
-
-**compiling**
-```diff
-+ app development
-+ cybersecurity
-+ nestjs / prisma
-+ postgresql / redis
-+ real-time apps (websockets)
-+ underwater robotics (ROV)
-```
-
-</td></tr>
-</table>
+<div align="center">
+<img src="./assets/focus.svg" width="100%" alt="online: javascript, node.js, react, next.js, SQL. compiling: app development, cybersecurity, nestjs, postgresql, real-time apps, ROV"/>
+</div>
 
 <br>
 
@@ -174,17 +151,9 @@ code that works on my machine and code that works in production.
 
 <br>
 
-```
-┌────────────────────────────────────────────────────────────┐
-│  root@ahmed:~# cat philosophy.txt                            │
-│  ────────────────────────────                                │
-│  "Code that only works on the happy path                      │
-│   isn't finished yet."                                        │
-│                                                                │
-│  root@ahmed:~# exit                                           │
-│  [ session closed ]                                            │
-└────────────────────────────────────────────────────────────┘
-```
+<div align="center">
+<img src="./assets/philosophy.svg" width="100%" alt="Code that only works on the happy path isn't finished yet."/>
+</div>
 
 </div>
 
