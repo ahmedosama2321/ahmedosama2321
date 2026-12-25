@@ -15,7 +15,7 @@
                                       ░      
 </pre>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=900&color=00D9FF&center=true&vCenter=true&width=650&lines=root%40ahmed%3A~%23+whoami;cs+student+%2F%2F+full-stack+%2B+apps+%2B+devops+%2B+security;building+apis+%2F%2F+building+rovs;%5Bok%5D+identity+resolved" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=900&color=00D9FF&center=true&vCenter=true&width=650&lines=root%40ahmed%3A~%23+whoami;cs+student+%2F%2F+full-stack+%2B+apps+%2B+security;building+apis+%2F%2F+building+rovs;%5Bok%5D+identity+resolved" /></a>
 
 <img src="https://img.shields.io/badge/root-ahmed__osama-00d9ff?style=flat-square&labelColor=0a0a0a">
 <img src="https://img.shields.io/badge/location-alexandria%2C%20eg-8be9fd?style=flat-square&labelColor=0a0a0a">
@@ -34,7 +34,6 @@
 │  [ 0.118s ] init subsystem: cs @ pharos university .......... ok │
 │  [ 0.226s ] init subsystem: node.js ......................... ok │
 │  [ 0.309s ] init subsystem: react + next.js ................. ok │
-│  [ 0.352s ] init subsystem: devops ........................... ok │
 │  [ 0.371s ] init subsystem: app development .................. ok │
 │  [ 0.384s ] init subsystem: security ......................... ok │
 │  [ 0.397s ] init subsystem: rov-robotics ...................... ok │
@@ -78,8 +77,8 @@ code that works on my machine and code that works in production.
        ( ◕.◕ )             ----------
         > ^ <               os      : windows / linux
                              editor  : vscode
-     /\_/\   /\_/\           field   : cs — full stack, apps, devops & security
-    ( ^.^ ) ( o.o )          path    : js -> node -> react -> next -> devops
+     /\_/\   /\_/\           field   : cs — full stack, apps, & security
+    ( ^.^ ) ( o.o )          path    : js -> node -> react -> next -> deployment
      > ^ <   > ^ <           uni     : pharos university, alexandria
                              langs   : arabic (native) · en (C1) · de (B1)
 ```
@@ -106,7 +105,6 @@ code that works on my machine and code that works in production.
 
 **compiling**
 ```diff
-+ devops (docker, ci/cd)
 + app development
 + cybersecurity
 + nestjs / prisma
@@ -122,16 +120,22 @@ code that works on my machine and code that works in production.
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
+<div align="center">
+<img src="./assets/request.svg" width="100%" alt="request flow: client, API, database"/>
+</div>
+
+<br>
+
 ## `~$ ./arsenal --list`
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=js,ts,cpp,nodejs,express,nestjs,react,nextjs,tailwind,postgres,mysql,prisma,redis,docker,githubactions,cs,python,git,linux,vscode&theme=dark&perline=10" />
+<img src="https://skillicons.dev/icons?i=js,ts,cpp,nodejs,express,nestjs,react,nextjs,tailwind,postgres,mysql,prisma,redis,cs,python,git,linux,vscode&theme=dark&perline=10" />
 </div>
 
 <br>
 
 <div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2000&pause=700&color=00D9FF&center=true&vCenter=true&width=650&lines=%24+npm+run+build;%24+docker+compose+up;%24+git+push+origin+main;%5Bok%5D+deployed" alt="terminal animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2000&pause=700&color=00D9FF&center=true&vCenter=true&width=650&lines=%24+npm+run+build;%24+npm+start;%24+git+push+origin+main;%5Bok%5D+deployed" alt="terminal animation"/>
 </div>
 
 <br>
